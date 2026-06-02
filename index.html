@@ -312,14 +312,14 @@ const SNACK_HIGH = [
 ];
 // ====== DATA ======
 const PLAN = {
-  weekId:"2026-W20",
-  weekRange:"11 May → 17 May 2026",
+  weekId:"2026-W23",
+  weekRange:"1 Jun → 7 Jun 2026",
   raceDate:"2027-03-14",
-  generated:"2026-05-13",
-  metrics:{ctl:39,atl:50,tsb:-4,ramp28:5,rhr:47,hrv:53},
+  generated:"2026-06-02",
+  metrics:{ctl:40,atl:41,tsb:-5,ramp28:3,rhr:46,hrv:70},
   body:{weight:"79.55 kg",bf:"22.5%",ffm:"61.65 kg",visc:"6 (excellent)"},
   days:[
-    {dow:"Mon",date:"11 May",pill:"rest",modality:"Rest",name:"Rest day",detail:"Coach note: home 3am after flight delays · sleep 4.28h",defaultStatus:"done",kcal:2300,carb:"Lower",p:140,c:240,f:80,note:"Mandatory rest after travel disruption — sleep 4.28h. Recovery from poor sleep matters more than the missed training. Eat normally, hydrate, take it easy.",
+    {dow:"Mon",date:"1 Jun",pill:"bike",modality:"Bike",name:"45' sciogligambe",detail:"~46 min · 20.6 km · 23 TSS · easy Z1 spin",defaultStatus:"done",kcal:2400,carb:"Medium",p:140,c:280,f:78,note:"Easy spin done — 20.6 km, 23 TSS. <em>Sciogligambe</em> = leg-loosener, pure Z1 flush. Nothing special needed on the plate, just eat to target. Good opener to the week.",
       meals:[
         {slot:"Breakfast",options:BREAKFAST_LOW},
         {slot:"Snack",options:SNACK_LOW},
@@ -335,10 +335,10 @@ const PLAN = {
           {name:"Pasta with chicken & feta",kcal:880,desc:"80g dry rigatoni + 150g chicken + 60g feta + asparagus + lemon + olive oil"}
         ]}
       ]},
-    {dow:"Tue",date:"12 May",pill:"run",modality:"Run",name:"8 @ Z1/Z2",detail:"~49 min · 8.17 km · 49 TSS",defaultStatus:"done",kcal:2600,carb:"Medium",p:140,c:300,f:80,note:"Easy 8 km done. Sleep 9.05h — recovered well from Mon's travel day.",
+    {dow:"Tue",date:"2 Jun",pill:"strength",modality:"Strength",name:"Strength + walk",detail:"Gym 0:22 · 12 hrTSS + 35 min walk · done",defaultStatus:"done",kcal:2500,carb:"Medium",p:145,c:290,f:80,note:"Strength + easy walk logged — this is your one strength slot this week, short but it counts. Protein matters most on lifting days: hit the 145 g, and get an Arla pouch + banana in within the hour. Full session is in the Workout tab.",
       meals:[
-        {slot:"Pre-run",options:[
-          {name:"Coffee + banana",tag:"recommended",kcal:90,desc:"Coffee + banana, fasted easy run"}
+        {slot:"Pre-session",options:[
+          {name:"Coffee + banana",tag:"recommended",kcal:90,desc:"Coffee + banana before the gym/walk"}
         ]},
         {slot:"Breakfast (post-run)",options:BREAKFAST_MED},
         {slot:"Snack",options:SNACK_MED},
@@ -354,7 +354,7 @@ const PLAN = {
           {name:"Chicken pasta + feta",kcal:900,desc:"100g dry rigatoni + 200g chicken breast + 60g feta + asparagus + lemon + olive oil"}
         ]}
       ]},
-    {dow:"Wed",date:"13 May",pill:"bike",modality:"Bike",name:"z2 + 20/40",detail:"~40 min · 8.51 km · 24 TSS",defaultStatus:"done",kcal:2400,carb:"Medium",p:140,c:280,f:75,note:"Bike done — shorter than the 42 TSS planned. Still rebuilding from travel fatigue. Don't push it if energy is still low — coach is reading the room.",
+    {dow:"Wed",date:"3 Jun",pill:"run",modality:"Run",name:"400 norvegesi",detail:"~57 min · 77 TSS · Norwegian 400m reps",defaultStatus:"planned",kcal:2750,carb:"Medium-high",p:140,c:350,f:80,note:"Quality day — Norwegian-style 400m reps, the hardest session of the week (77 TSS). Coffee + banana pre, SIS gel if the reps bite. Carb-forward: push the 350 g, and get protein + carbs in straight after.",
       meals:[
         {slot:"Breakfast",options:BREAKFAST_MED},
         {slot:"Snack",options:SNACK_LOW},
@@ -370,7 +370,7 @@ const PLAN = {
           {name:"Hake pasta",kcal:920,desc:"100g dry rigatoni + 200g hake (flaked) + lemon + capers + olive oil + asparagus on side"}
         ]}
       ]},
-    {dow:"Thu",date:"14 May",pill:"strength",modality:"Strength",name:"gym? (optional)",detail:"Coach proposed — optional this week given travel fatigue",defaultStatus:"planned",kcal:2400,carb:"Lower",p:145,c:260,f:80,note:"Coach put 'gym?' with a question mark — optional given the travel jet-lag. Decision: if you slept well last night + legs feel OK, do the session in the Workout tab. If still drained, skip it and rest — recovery wins this week.",
+    {dow:"Thu",date:"4 Jun",pill:"bike",modality:"Bike",name:"z2 + 20/40",detail:"~1:04 · 42 TSS",defaultStatus:"planned",kcal:2500,carb:"Medium",p:140,c:300,f:78,note:"Aerobic bike with 20/40 surges — easy on the legs after Wednesday's reps. Medium fuel, keep protein steady, eat to target.",
       meals:[
         {slot:"Breakfast",options:BREAKFAST_LOW},
         {slot:"Lunch (pack-friendly)",options:[
@@ -378,14 +378,14 @@ const PLAN = {
           {name:"Chicken rice bowl (small)",kcal:680,desc:"150g chicken breast + 150g cooked rice + steamed broccoli + olive oil + lemon"},
           {name:"Tuna pasta salad",kcal:680,desc:"80g dry rigatoni + 1 can tuna + capers + romaine + olive oil + lemon"}
         ]},
-        {slot:"Post-strength snack",options:SNACK_MED},
+        {slot:"Snack",options:SNACK_MED},
         {slot:"Dinner",options:[
           {name:"Chicken + rice",tag:"recommended",kcal:880,desc:"200g grilled chicken + 200g cooked rice + roasted broccoli + olive oil + lemon"},
           {name:"Hake + rice",kcal:880,desc:"200g pan-grilled hake + 200g cooked rice + asparagus + olive oil + lemon + romaine"},
           {name:"Pasta with chicken & feta",kcal:880,desc:"80g dry rigatoni + 150g chicken + 60g feta + asparagus + lemon + olive oil"}
         ]}
       ]},
-    {dow:"Fri",date:"15 May",pill:"run",modality:"Run",name:"fartlek 45/15",detail:"~46 min · 63 TSS",defaultStatus:"planned",kcal:2700,carb:"Medium-high",p:140,c:340,f:80,note:"Quality run, 45s on / 15s easy fartlek. Coffee + SIS pre-run if effort feels hard.",
+    {dow:"Fri",date:"5 Jun",pill:"run",modality:"Run",name:"25' @Z2 + 5×12\"",detail:"~50 min · 66 TSS · short sharp reps",defaultStatus:"planned",kcal:2700,carb:"Medium-high",p:140,c:330,f:80,note:"Easy Z2 block, then 5×12-second efforts — neuromuscular and short, not a grind. Coffee + banana pre. Carbs a touch higher to set up the weekend's volume.",
       meals:[
         {slot:"Pre-run",options:[
           {name:"Coffee + banana + SIS",tag:"recommended",kcal:120,desc:"Coffee + banana + 1 SIS gel during the harder reps"}
@@ -404,7 +404,7 @@ const PLAN = {
           {name:"Pasta Bolognese",kcal:920,desc:"100g dry rigatoni + 150g beef mince + Mutti tomato + 30g parmigiano + romaine"}
         ]}
       ]},
-    {dow:"Sat",date:"16 May",pill:"bike",modality:"Bike",name:"Z2 to LT1",detail:"~1:16 · 59 TSS",defaultStatus:"planned",kcal:2700,carb:"Medium",p:140,c:310,f:80,note:"Longer Z2 ride with LT1 efforts. Sets up Sunday's variable-intensity long run.",
+    {dow:"Sat",date:"6 Jun",pill:"bike",modality:"Bike",name:"Z2 to LT1 (short)",detail:"~1:06 · 49 TSS",defaultStatus:"planned",kcal:2600,carb:"Medium",p:140,c:310,f:80,note:"Z2 ride building to LT1 — primes the legs for Sunday's long run without digging a hole. Medium fuel, hydrate well, save the big carbs for tomorrow.",
       meals:[
         {slot:"Breakfast",options:BREAKFAST_MED},
         {slot:"Snack",options:SNACK_LOW},
@@ -420,7 +420,7 @@ const PLAN = {
           {name:"Chicken pasta",kcal:920,desc:"100g dry rigatoni + 200g chicken + 60g feta + asparagus + lemon + olive oil"}
         ]}
       ]},
-    {dow:"Sun",date:"17 May",pill:"run",modality:"Run",name:"Fartlek a intensità variabili",detail:"~1:17 · 105 TSS",defaultStatus:"planned",kcal:2900,carb:"High",p:145,c:430,f:80,note:"Variable-intensity long fartlek — coach's twist on the long run. Coffee + banana pre, SIS during. At 1h+, you'll want mid-run fuel.",
+    {dow:"Sun",date:"7 Jun",pill:"run",modality:"Run",name:"The classic",detail:"~1:27 · 119 TSS · long run",defaultStatus:"planned",kcal:2950,carb:"High",p:145,c:440,f:80,note:"Long run — biggest TSS of the week (119). At ~87 min you're right on the watchlist line, so given the old stress fracture: banana + honey pre-run and a SIS gel mid-run. Carb-load at lunch after. Don't skimp on fuel today.",
       meals:[
         {slot:"Pre-run",options:[
           {name:"Coffee + banana + SIS",tag:"recommended",kcal:140,desc:"Coffee + banana before, SIS gel during run"}
@@ -443,7 +443,7 @@ const PLAN = {
       ]}
   ],
   strength:{
-    when:"Thursday 14 May · gym? (coach proposed, optional this week)",
+    when:"Tuesday 2 Jun · strength (done) — your one strength slot this week",
     block:"~50 min · using your building gym kit",
     exercises:[
       {name:"Concept2 rower warm-up",tag:"Warm-up · easy Z1",sets:"5",reps:"min",sets_label:"min",reps_label:"steady",cue:"5 minutes easy on the rower at conversational effort (~20–22 SPM, drag factor wherever the machine sits). Whole-body activation, opens the hips and engages the back without loading the legs hard. If the rower's busy, the elliptical works the same way."},
